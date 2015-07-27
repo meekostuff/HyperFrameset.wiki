@@ -54,3 +54,7 @@
 
 - Hazard expression filters shouldn't be plain JS. See AngularJS filters.
 
+- Auto DOM monitoring (implemented in DOMSprockets) makes some operations expensive. It should be called manually.
+    + node moved handling (table sorting, etc)
+    + DOM fixups
+
