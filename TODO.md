@@ -34,10 +34,6 @@
 
 - `<hf-frame>` disabling while `hidden` is shoddy
 
-- no `@src` `<hf-frame>`s should be replaced by `<hf-panel>` or something else
-
-- use frameset document namespaces for Hazard Templates
-
 - frame transition animations
 
 - frame transition callbacks
@@ -48,13 +44,4 @@
 
 - binding (DOMSprockets?) sets for `<hf-frame>`
 
-- enteredState / leftState notifications aren't always timed right
-
 - enteredState / leftState need more info, especially oldURL / newURL
-
-- Hazard expression filters shouldn't be plain JS. See AngularJS filters.
-
-- Auto DOM monitoring (implemented in DOMSprockets) makes some operations expensive. It should be called manually.
-    + node moved handling (table sorting, etc)
-    + DOM fixups
-
