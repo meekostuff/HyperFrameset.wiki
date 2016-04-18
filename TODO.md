@@ -5,7 +5,7 @@
     + Might mean line numbers in scripting errors in frameset actually line up.
 
 - Alternatively could use redirection to the frameset page (only if frameset page is in the scope dir of landing page)
-    + This would allow HyperFrameset to work on file:/// - see cross-site restrictions
+    + This would allow HyperFrameset to work on file:/// under Firefox - see cross-site restrictions
     + Could use [interception](https://github.com/meekostuff/interception)
     + This is actually more effective than "capturing" at defeating the browser preloader.
     + Might mean line numbers in scripting errors in frameset actually line up.
