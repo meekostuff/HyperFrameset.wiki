@@ -55,6 +55,23 @@
 
 - enteredState / leftState need more info, especially oldURL / newURL
 
+- per-frame state signals
+
 - more powerful layout and dimensioning for panels (see ampproject maybe)
 
+- use IntersectionObserver
+
 - floating panels - panels that can be responsively pinned / floating / popup
+
+- more boot-url params. e.g. configdir, scriptdir
+
+- scoped boot options OR something like a site-map
+
+- support XHTML templates
+
+- Linting tools for frameset documents
+
+- frameset visual designer
+
+- Allow config.js to be inlined with options.js and boot.js
+
