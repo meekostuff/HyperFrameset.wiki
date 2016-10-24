@@ -51,8 +51,6 @@
 
 - more error handling
 
-- scoped stylesheets for `<hf-frame>`
-
 - binding (DOMSprockets?) sets for `<hf-frame>`
 
 - enteredState / leftState need more info, especially oldURL / newURL
